@@ -1,0 +1,1 @@
+# 1-1-va-1-N-munosabatlarni-tashqi-kalitlar-bilan-modellashtirish
